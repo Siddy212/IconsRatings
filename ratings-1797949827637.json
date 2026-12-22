@@ -1,14 +1,14 @@
 [
   {
     "name": "imdb",
-    "url": "https://raw.githubusercontent.com/Siddy212/IconsRatings/imdb.png"
+    "url": "https://raw.githubusercontent.com/Siddy212/IconsRatings/main/imdb.png"
   },
   {
     "name": "rt critics",
-    "url": "https://raw.githubusercontent.com/Siddy212/IconsRatings/RT.png"
+    "url": "https://raw.githubusercontent.com/Siddy212/IconsRatings/main/RT.png"
   },
   {
     "name": "metacritic",
-    "url": "https://raw.githubusercontent.com/Siddy212/IconsRatings/metacritic.png"
+    "url": "https://raw.githubusercontent.com/Siddy212/IconsRatings/main/metacritic.png"
   }
 ]
